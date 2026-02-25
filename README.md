@@ -10,7 +10,9 @@
 ![](https://img.shields.io/badge/3%2B%20years%20experience-1f6feb?style=flat-square)
 ![](https://img.shields.io/badge/Bengaluru,%20India-238636?style=flat-square&logo=googlemaps&logoColor=white)
 ![](https://img.shields.io/badge/open%20to%20work-da3633?style=flat-square)
-
+<div align="center">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in" />
+</div>
 </div>
 
 ---
