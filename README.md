@@ -21,12 +21,17 @@
 
 ```typescript
 const ragul = {
-  role:      "Software Engineer @ UPRIO, Bengaluru",
-  stack:     ["TypeScript", "React", "Node.js", "AWS Lambda", "React Native"],
-  focus:     ["Real-Time Systems", "Event-Driven Architecture", "Mobile Apps"],
+  role: "Software Engineer @ UPRIO, Bengaluru",
+  stack: ["TypeScript", "React", "Node.js", "AWS Lambda", "React Native"],
+  focus: ["Real-Time Systems", "Event-Driven Architecture", "AI-Integrated Pipelines"],
+  ai: {
+    tools: ["Gemini AI", "Claude AI"],
+    shipped: ["AI Skill Mapping via SQS", "CI/CD with AI Code Review"],
+    approach: "Prompt-engineered, async, production-grade",
+  },
   education: "B.Tech IT — CGPA 9.24/10",
-  learning:  ["Docker", "Kubernetes", "AWS Advanced"],
-  openTo:    "Collaborations & interesting engineering challenges",
+  learning: ["LLM Agents & Orchestration", "System Design at Scale", "Containerization & Orchestration"],
+  openTo: "Collaborations & interesting engineering challenges",
 };
 ```
 
